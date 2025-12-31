@@ -1,0 +1,7 @@
+{
+  "name": "AsianGlos POS",
+  "description": "A production-ready POS system tailored for Asian grocery stores featuring multi-language product support, weight-based pricing, and real-time inventory management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
